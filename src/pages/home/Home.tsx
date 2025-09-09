@@ -22,7 +22,7 @@ function Home() {
                         </p>
 
                         <div className="flex justify-around gap-4">
-                            <Link to="/manipulados" className='rounded text-green-500 border-black border-solid border-2 py-2 px-4 hover:bg-green-200 transition'>
+                            <Link to="/categorias" className='rounded text-green-500 border-black border-solid border-2 py-2 px-4 hover:bg-green-200 transition'>
                                 Conheça nossos serviços
                             </Link>
                         </div>

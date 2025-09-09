@@ -1,0 +1,30 @@
+import axios from 'axios';
+import type { Categoria } from '../models/Categoria';
+
+const api = axios.create({
+  baseURL: 'http://localhost:4000' // ajuste para a porta do seu backend
+});
+
+export const getCategorias = async () => {
+  const response = await api.get<Categoria[]>('/categorias');
+  return response.data;
+};
+
+export const getCategoriaById = async (id: number) => {
+  const response = await api.get<Categoria>(`/categorias/${id}`);
+  return response.data;
+};
+
+export const createCategoria = async (categoria: Omit<Categoria, 'id'>) => {
+  const response = await api.post<Categoria>('/categorias', categoria);
+  return response.data;
+};
+
+export const updateCategoria = async (id: number, categoria: Omit<Categoria, 'id'>) => {
+  const response = await api.put<Categoria>(`/categorias/${id}`, categoria);
+  return response.data;
+};
+
+export const deleteCategoria = async (id: number) => {
+  await api.delete(`/categorias/${id}`);
+};

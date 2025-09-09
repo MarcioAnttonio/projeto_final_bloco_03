@@ -7,7 +7,7 @@ export default function Navbar() {
       <span className="font-bold text-xs">Farmácia PetVida</span>
       <ul className="flex gap-4 text-xs">
         <li><Link to="/" className="hover:underline">Início</Link></li>
-        <li><Link to="/manipulados" className="hover:underline">Manipulados</Link></li>
+  <li><Link to="/categorias" className="hover:underline">Categorias</Link></li>
         <li><Link to="/contato" className="hover:underline">Contato</Link></li>
       </ul>
     </nav>
